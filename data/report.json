@@ -1,15 +1,15 @@
 {
  "commandants": 3729,
  "sans_style": 241,
- "avec_combo": 1506,
+ "avec_combo": 1507,
  "preconstruits": 198,
  "noms_fr": 3398,
  "universes_beyond": 1491,
  "puissance": {
   "1": 415,
-  "2": 2732,
-  "3": 453,
-  "4": 129,
+  "2": 2729,
+  "3": 455,
+  "4": 130,
   "5": 0
  },
  "complexite": {
@@ -38,5 +38,5 @@
  ],
  "references_puissance_introuvables": [],
  "corrections_sans_correspondance": [],
- "date": "2026-11-23"
+ "date": "2026-11-30"
 }
